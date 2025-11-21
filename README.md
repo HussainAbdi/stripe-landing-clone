@@ -10,7 +10,7 @@ https://stripe-landing-clone-delta.vercel.app/
 
 ```bash
 git clone https://github.com/HussainAbdi/stripe-landing-clone.git
-cd <project-name>
+cd stripe-landing-clone
 npm install
 npm run dev
 ```
