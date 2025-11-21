@@ -3,7 +3,7 @@
 A clean, responsive landing page inspired by Stripe’s design style.
 Built with Next.js and Tailwind CSS to strengthen my frontend fundamentals and practice modern UI layout patterns.
 
-### Live Demo
+### Demo
 https://stripe-landing-clone-delta.vercel.app/
 
 ## Getting Started
